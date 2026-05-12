@@ -1,0 +1,195 @@
+<!DOCTYPE html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <title>Cabaña SQL</title>
+    <link rel="stylesheet" href="styles/styles.css" />
+  </head>
+  <body>
+
+    <header class="header">
+      <h1>Cabaña sql</h1>
+      <nav>
+        <ul class="nav">
+          <li><a href="#complejo">El Complejo</a></li>
+          <li><a href="#ubicacion">Ubicación</a></li>
+          <li><a href="#cabanas">Las Cabañas</a></li>
+          <li><a href="#consultas">Consultas</a></li>
+        </ul>
+      </nav>
+    </header>
+
+    <main>
+
+      <section id="hero">
+        <h2>Cabañas SQL</h2>
+        <p>Descubri el poder de las Relaciones</p>
+        <a href="#complejo">Conocenos</a>
+        <a href="#cabanas">Cabañas</a>
+      </section>
+
+      <section id="complejo">
+        <h2>Conoce Nuestro Complejo</h2>
+        <p>
+          Ubicado en una calle cerrada contra la montaña, a una cuadra
+          del lago Lacar y a cuatro del centro de la ciudad, es el lugar
+          ideal para descansar estando cerca de todo.
+        </p>
+        <p>Contamos además con:</p>
+        <ul>
+          <li>Picina climatizada</li>
+          <li>Quincho cerrado con parrilla</li>
+          <li>Cocheras cubiertas</li>
+          <li>Juegos infantiles</li>
+          <li>Solarium</li>
+        </ul>
+      </section>
+
+      <section id="ubicacion">
+        <h2>Conoce nuestra excelente ubicación</h2>
+
+        <article>
+          <h3>Vas a estar cerca de todo:</h3>
+          <p>Distancia desde el complejo</p>
+          <ul>
+            <li>5 minutos de la costanera del lago Lacar.</li>
+            <li>10 minutos del centro del centro civico.</li>
+            <li>30 minutos del cerro chapelco.</li>
+            <li>5 minutos del inicio de la ruta de 7 lagos.</li>
+          </ul>
+        </article>
+
+        <address>
+          Coronel Diaz 1156<br />
+          San Martin de los Andes
+        </address>
+      </section>
+
+      <section id="cabanas">
+        <h2>Descubrí el placer de descansar como si estuvieras en casa</h2>
+        <div class="cards">
+
+        <article class="card">
+          <img src="media/cabana.jpg" alt="Interior de cabaña" class="card-img" />
+          <h3>Cabaña para 4 y 5 personas</h3>
+          <p>
+            Un refugio ideal para familias que buscan
+            tranquilidad y confort
+          </p>
+          <ul>
+            <li>20 m2</li>
+            <li>wifi de alta velocidad</li>
+            <li>Ambiente climatizado</li>
+            <li>Cocina Completa</li>
+          </ul>
+          <a href="#">ver detalles</a>
+          <a href="#consultas">Consultar</a>
+        </article>
+
+        <article class="card">
+          <img src="media/cabana2.jpg" alt="Interior de cabaña" class="card-img" />
+          <h3>Cabaña para 3 y 4 personas</h3>
+          <p>
+            Un refugio ideal para parejas o pequeñas familias que buscan
+            tranquilidad y confort
+          </p>
+          <ul>
+            <li>20 m2</li>
+            <li>wifi de alta velocidad</li>
+            <li>Ambiente climatizado</li>
+          </ul>
+          <a href="#">ver detalles</a>
+          <a href="#consultas">Consultar</a>
+        </article>
+
+        <article class="card">
+          <img src="media/cabana3.jpg" alt="Interior de cabaña" class="card-img" />
+          <h3>Cabaña para 1 y 2 personas</h3>
+          <p>
+            Un refugio ideal para parejas o pequeñas familias que buscan
+            tranquilidad y confort
+          </p>
+          <ul>
+            <li>20 m2</li>
+            <li>wifi de alta velocidad</li>
+            <li>Ambiente climatizado</li>
+            <li>Cocina Completa</li>
+            <li>Caja de seguridad</li>
+          </ul>
+          <a href="#">ver detalles</a>
+          <a href="#consultas">Consultar</a>
+        </article>
+        </div>
+      </section>
+
+      <section id="consultas">
+        <h2>Consulta sobre disponibilidad</h2>
+
+        <form>
+          <label for="ingreso">Fecha de ingreso</label>
+          <input type="date" id="ingreso" name="ingreso" />
+
+          <label for="salida">Fecha de salida</label>
+          <input type="date" id="salida" name="salida" />
+
+          <label for="adultos">Adultos</label>
+          <input type="number" id="adultos" name="adultos" value="2" />
+
+          <label for="menores">Menores</label>
+          <input type="number" id="menores" name="menores" value="1" />
+
+          <label for="nombre">Nombre Completo</label>
+          <input
+            type="text"
+            id="nombre"
+            name="nombre"
+            placeholder="Ingrese su nombre"
+          />
+
+          <label for="telefono">Telefono</label>
+          <input
+            type="tel"
+            id="telefono"
+            name="telefono"
+            placeholder="Ingrese su telefono"
+          />
+
+          <label for="email">Email</label>
+          <input
+            type="email"
+            id="email"
+            name="email"
+            placeholder="Ingrese su email"
+          />
+
+          <label for="mensaje">Mensaje</label>
+          <textarea
+            id="mensaje"
+            name="mensaje"
+            rows="4"
+            cols="50"
+            placeholder="Ingrese su consulta"
+          ></textarea>
+
+          <button type="submit">Consultar</button>
+        </form>
+      </section>
+
+    </main>
+
+    <footer>
+      <p>Cabaña SQL</p>
+
+      <section>
+        <h2>Contacto</h2>
+        <ul>
+          <li><a href="mailto:Cabañas@sma.com.ar">Cabañas@sma.com.ar</a></li>
+          <li><a href="tel:+5429442020 20">2944 -202020</a></li>
+          <li><a href="https://wa.me/5429442020 20">2944 -202020</a></li>
+          <li>Coronel Diaz 1156</li>
+        </ul>
+      </section>
+    </footer>
+
+  </body>
+</html>
